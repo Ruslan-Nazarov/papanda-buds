@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Papanda Buds",
+    "slug": "papanda-buds",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.papanda.buds.publicapp",
+      "versionCode": 2
+    },
+    "plugins": []
+  }
+}
